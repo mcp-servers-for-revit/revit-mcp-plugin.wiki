@@ -1,5 +1,3 @@
-# Driving Revit through MCP
-
 ## Step-by-Step Connection to Revit
 
 ### 1. Environment Preparation
