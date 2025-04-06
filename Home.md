@@ -1,3 +1,35 @@
-Welcome to the revit-mcp-plugin wiki!
+# Revit-MCP Wiki
 
-- [Driving-Revit-through-MCP](/en/Driving-Revit-through-MCP.md)
+Welcome to the Revit-MCP project Wiki!
+
+## Project Introduction
+
+Revit-MCP is a framework that implements the MCP protocol based on Autodesk Revit software. It allows AI conversation clients compatible with the MCP protocol to drive Revit. Through this framework, you can use natural language to interact with AI to control Revit for modeling and other operations.
+
+## Project Components
+
+The project consists of three main parts:
+
+1. **[revit-mcp](https://github.com/revit-mcp/revit-mcp)**: Connects with AI conversation clients. Responsible for providing executable functions to the AI conversation client and communicating with Revit.
+2. **[revit-mcp-plugin](https://github.com/revit-mcp/revit-mcp-plugin)**: This is a Revit plugin used to receive AI commands, load command sets, and execute specific functions.
+3. **[revit-mcp-commandset](https://github.com/revit-mcp/revit-mcp-commandset)**: Command sets are actual executable commands wrapped based on Revit external events. Developers can add functionality to the command set or customize their own work sets.
+
+## Document Directory
+
+- [Driving Revit through MCP](Driving-Revit-through-MCP.md) - Detailed installation and usage instructions
+- [Custom Command Development](Custom-Command-Development.md) - How to develop custom commands (to be added)
+- [Frequently Asked Questions](FAQ.md) - Common questions and solutions (to be added)
+
+## Language
+
+- [中文版](zh/Home.md) - Chinese documentation
+
+## Contact Us
+
+You can contact us through:
+
+- GitHub: [revit-mcp Organization](https://github.com/revit-mcp)
+- Discord: [Link to be added]
+- QQ Group: [Group number to be added]
+
+We look forward to building the project together with you!
