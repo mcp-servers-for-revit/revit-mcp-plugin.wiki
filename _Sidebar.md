@@ -1,13 +1,13 @@
 # Navigation
 
-- [Home](Home.md)
-- [Driving Revit through MCP](Driving-Revit-through-MCP.md)
+- [Home](https://github.com/revit-mcp/revit-mcp-plugin/wiki)
+- [Driving Revit through MCP](https://github.com/revit-mcp/revit-mcp-plugin/wiki/Driving-Revit-through-MCP)
 
 ## Development Documents
-- [Custom Command Development](Custom-Command-Development.md) (to be added)
+- [Custom Command Development](https://github.com/revit-mcp/revit-mcp-plugin/wiki/Custom-Command-Development) (to be added)
 
 ## Help
-- [Frequently Asked Questions](FAQ.md) (to be added)
+- [Frequently Asked Questions](https://github.com/revit-mcp/revit-mcp-plugin/wiki/FAQ) (to be added)
 - [Issue Reporting](https://github.com/revit-mcp/revit-mcp/issues)
 
 ## Related Projects

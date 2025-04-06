@@ -16,9 +16,9 @@ The project consists of three main parts:
 
 ## Document Directory
 
-- [Driving Revit through MCP](Driving-Revit-through-MCP.md) - Detailed installation and usage instructions
-- [Custom Command Development](Custom-Command-Development.md) - How to develop custom commands (to be added)
-- [Frequently Asked Questions](FAQ.md) - Common questions and solutions (to be added)
+- [Driving Revit through MCP](https://github.com/revit-mcp/revit-mcp-plugin/wiki/Driving-Revit-through-MCP) - Detailed installation and usage instructions
+- [Custom Command Development](https://github.com/revit-mcp/revit-mcp-plugin/wiki/Custom-Command-Development) - How to develop custom commands (to be added)
+- [Frequently Asked Questions](https://github.com/revit-mcp/revit-mcp-plugin/wiki/FAQ) - Common questions and solutions (to be added)
 
 ## Contact Us
 
