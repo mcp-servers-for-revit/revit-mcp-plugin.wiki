@@ -7,7 +7,9 @@
 Install the following software or environments:
 
 - An MCP service-supported client, such as Claude, Cline, Cherry, etc.
-- Revit
+- Autodesk Revit 2019~2024
+- Windows 10 or Windows 11
+- .NET Framework 4.8
 - Node.js 18 or above
 
 ### 2. Building the MCP Server
@@ -83,45 +85,34 @@ Save and restart the Claude client, then check the running status:
 
 // to be added
 
-### 3. Compiling the Revit Plugin Client
+### 3. Installing the Revit MCP Plugin
 
-**Clone the repository**
+We now provide an official installation package for the Revit MCP Plugin (v1.0.0 and above), which simplifies the setup process.
 
-```bash
-git clone https://github.com/revit-mcp/revit-mcp-plugin.git
-```
+**Download and Install**
 
-**Add references and compile**
+1. Download the installation package from the [official releases page](https://github.com/revit-mcp/revit-mcp-plugin/releases/tag/v1.0.0)
+2. Close Revit if it's currently running
+3. Run the installer and follow the on-screen prompts
+4. The installer will automatically register the plugin with Revit
 
-After opening the project, add the `RevitAPI` and `RevitAPIUI` references in the file explorer, then compile the project.
+No manual compilation or registration file creation is required when using the official installer.
 
-**Add Revit plugin registration file**
+> **Note**: If you prefer to build from source or need a customized version, the source code is available in the [GitHub repository](https://github.com/revit-mcp/revit-mcp-plugin).
 
-Open the path `C:\ProgramData\Autodesk\Revit\Addins\<your version>`
+### 4. Using the Plugin
 
-Create a file with the `.addin` suffix here, with the following format example:
+1. Start Revit
+2. The MCP plugin will be available in the "Add-Ins" tab
+3. Click on the "MCP service switch" to enable/disable the service
 
-```xml
-<?xml version="1.0" encoding="utf-8"?>
-<RevitAddIns>
-  <AddIn Type="Application">
-    <n>revit-mcp</n>
-    <Assembly>revit-mcp-plugin.dll</Assembly> 
-    <FullClassName>revit_mcp_plugin.Core.Application</FullClassName>
-    <ClientId>090A4C8C-61DC-426D-87DF-E4BAE0F80EC1</ClientId>
-    <VendorId>revit-mcp</VendorId>
-    <VendorDescription>https://github.com/revit-mcp/revit-mcp</VendorDescription>
-  </AddIn>
-</RevitAddIns>
-```
+In your AI dialogue client, you can now enter commands to control Revit, for example: "Create a wall"
 
-The `Assembly` should point to the compiled `revit-mcp-plugin.dll` file.
+## Key Features
 
-### 4. Dialogue
-
-Open Revit -> Enter project -> Add-ins -> MCP service switch
-
-In the dialogue client, enter a command, for example: Create a wall
+* Integration with MCP server, enabling AI operation of Revit
+* Support for multiple Revit versions (2019~2024)
+* Extensible command set management
 
 ## Adding Custom Functionality
 
@@ -132,3 +123,7 @@ In the dialogue client, enter a command, for example: Create a wall
 ### 2. Add command implementation in the Revit plugin client
 
 // to be added
+
+## Support
+
+For questions or issues, please contact us or submit an issue through our [GitHub repository](https://github.com/revit-mcp/revit-mcp-plugin).

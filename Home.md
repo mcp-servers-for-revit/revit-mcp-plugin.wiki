@@ -20,16 +20,12 @@ The project consists of three main parts:
 - [Custom Command Development](Custom-Command-Development.md) - How to develop custom commands (to be added)
 - [Frequently Asked Questions](FAQ.md) - Common questions and solutions (to be added)
 
-## Language
-
-- [中文版](zh/Home.md) - Chinese documentation
-
 ## Contact Us
 
 You can contact us through:
 
 - GitHub: [revit-mcp Organization](https://github.com/revit-mcp)
-- Discord: [Link to be added]
-- QQ Group: [Group number to be added]
+- Discord: [Discord](https://discord.gg/cGzUGurq)
+- QQ Group:  [QQ Group](http://qm.qq.com/cgi-bin/qm/qr?_wv=1027&k=kLnQiFVtYBytHm7R58KFoocd3mzU_9DR&authKey=fyXDOBmXP7FMkXAWjddWZumblxKJH7ZycYyLp40At3t9%2FOfSZyVO7zyYgIROgSHF&noverify=0&group_code=792379482)
 
 We look forward to building the project together with you!
