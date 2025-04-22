@@ -25,7 +25,7 @@ The project consists of three main parts:
 You can contact us through:
 
 - GitHub: [revit-mcp Organization](https://github.com/revit-mcp)
-- Discord: [Discord](https://discord.gg/cGzUGurq)
+- Discord: [Discord](https://discord.gg/EYZFN9Xb4J)
 - QQ Group:  [QQ Group](http://qm.qq.com/cgi-bin/qm/qr?_wv=1027&k=kLnQiFVtYBytHm7R58KFoocd3mzU_9DR&authKey=fyXDOBmXP7FMkXAWjddWZumblxKJH7ZycYyLp40At3t9%2FOfSZyVO7zyYgIROgSHF&noverify=0&group_code=792379482)
 
 We look forward to building the project together with you!
